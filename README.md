@@ -22,9 +22,10 @@ an AI control plane that won't act without permission, and hardware from wearabl
 | [**jellstrip-apps**](https://github.com/DevangChaturvedi-git/jellstrip-apps) | An Apple-style ecosystem on my own server: device hub, Android + macOS apps (notifications, calls, clipboard, AirPods handoff), my macOS shell **a@**, and **Drop** — AirDrop for anyone | Python · Kotlin/Java · Swift/SwiftUI · Docker |
 | [**adi-yt**](https://github.com/DevangChaturvedi-git/adi-yt) | YouTube + YouTube Music in one app for web, Android and Android TV on my own server: synced history, music mode with radio and lyrics, playlist import, Play on TV, live TV launcher | JavaScript · Kotlin/Compose · Java · Python |
 | [**Peanut**](https://github.com/DevangChaturvedi-git/Peanut) | Self-hosted AI control plane: deterministic capability & model routing, policy engine, approval gate and verification in front of 17 MCP integrations | Python · MCP · Docker · OpenAI-compatible API |
+| [**device-hardening**](https://github.com/DevangChaturvedi-git/device-hardening) | Locking down an Android phone (no root, bank/UPI apps intact) and a Mac: de-Google, debloat with rollback (+0.9 GB free RAM), privacy pass, own DNS/VPN | ADB · Bash · Python · macOS |
 | [**CivicEdge**](https://github.com/DevangChaturvedi-git/CivicEdge) | Local-first smart-city edge node: MQTT over TLS, default-deny data egress, signed tamper-evident ledger, 111 emulated devices, WAN fault injection — with an IEEE-format paper | Python · MQTT · Docker |
 
-Also on JellsTrip: **adi@search** and **Octorr** — details in the [JellsTrip README](https://github.com/DevangChaturvedi-git/JellsTrip#the-apps-i-built).
+Also on JellsTrip: **adi@search**, [**Octorr**](https://github.com/DevangChaturvedi-git/octorr) (music streaming backend) and my [**cleanyourtv**](https://github.com/DevangChaturvedi-git/cleanyourtv) TV launcher fork — details in the [JellsTrip README](https://github.com/DevangChaturvedi-git/JellsTrip#the-apps-i-built).
 
 ## 🔌 Embedded & hardware
 
