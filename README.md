@@ -2,10 +2,13 @@
 
 # Hi, I'm Devang 👋
 
-**B.Tech CSE (IoT) @ VIT Vellore** · infrastructure, embedded systems and AI orchestration
+**B.Tech CSE (IoT) @ VIT Vellore** · cloud infrastructure, security, embedded systems and AI
 
 I build things that run 24/7 — a self-hosted cloud with ~70 services and my own apps on top of it,
-an AI control plane that won't act without permission, and hardware from wearables to motor controllers.
+an AI control plane that won't act without permission, an OS-level vault for AI models,
+and hardware from wearables to motor controllers.
+
+**[Portfolio + live Kavach demo →](https://devang-chaturvedi.vercel.app)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-devang--chaturvedi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/devang-chaturvedi-664399361)
 [![Email](https://img.shields.io/badge/Email-devangchaturvedi09@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:devangchaturvedi09@gmail.com)
@@ -18,6 +21,7 @@ an AI control plane that won't act without permission, and hardware from wearabl
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Kavach**](https://github.com/DevangChaturvedi-git/Kavach) | OS-level vault for AI model weights: TPM-measured boot key release, eBPF LSM wall that root can't cross, sealed-memory inference, owner key broker with revocation, remote attestation; 32/32 root attacks blocked | Linux · eBPF · TPM 2.0 · systemd · Python |
 | [**JellsTrip**](https://github.com/DevangChaturvedi-git/JellsTrip) | My self-hosted cloud: Proxmox, ~70 containers, Tailscale zero-trust access, Caddy + SSO, private DNS, a full security hardening (firewalls with auto-rollback, identity-based access, intrusion alerts, encrypted backups, pinned images) | Proxmox · Docker · Tailscale · Caddy · AdGuard · Unbound · Linux |
 | [**jellstrip-apps**](https://github.com/DevangChaturvedi-git/jellstrip-apps) | An Apple-style ecosystem on my own server: device hub, Android + macOS apps (notifications, calls, clipboard, AirPods handoff), my macOS shell **a@**, and **Drop** — AirDrop for anyone | Python · Kotlin/Java · Swift/SwiftUI · Docker |
 | [**adi-yt**](https://github.com/DevangChaturvedi-git/adi-yt) | YouTube + YouTube Music in one app for web, Android and Android TV on my own server: synced history, music mode with radio and lyrics, playlist import, Play on TV, live TV launcher | JavaScript · Kotlin/Compose · Java · Python |
